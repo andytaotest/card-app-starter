@@ -13,7 +13,15 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/cards" element={<CardList />} />
-        {/* TODO: Complete the routes */}
+        
+        {/* Route for adding a new card */}
+        <Route path="/cards/add" element={<AddCard />} />
+        
+        {/* Route for editing a card. :id is a variable parameter */}
+        <Route path="/cards/edit/:id" element={<EditCard />} />
+
+        {/* Catch-all route: Redirect unknown paths to Home */}
+        <Route path="*" element={<Navigate to="/" />} />
       </Routes>
     </BrowserRouter>
   );
