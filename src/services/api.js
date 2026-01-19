@@ -1,9 +1,8 @@
 /**
  * API Service
- * * NOTE: If you are running a local backend (like Node/Express), 
- * change the string below to your backend URL (e.g., "http://localhost:3001")
+ * Now points to your Render backend via the .env file
  */
-const API_URL = process.env.REACT_APP_API_URL || "http://localhost:3001"; 
+const API_URL = process.env.REACT_APP_API_URL; 
 
 export async function getCards() {
   const res = await fetch(`${API_URL}/allcards`);
@@ -36,5 +35,5 @@ export async function deleteCard(id) {
     method: "DELETE",
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return res.json(); // Assumes backend returns the deleted item or success message
+  return res.json();
 }
