@@ -1,0 +1,36 @@
+[33mcommit 58c51525bacd98d55087314ee82bc23379216777[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: 85a2295 00c5d20
+Author: Chang Chih Hsuan <24037723@myrp.edu.sg>
+Date:   Mon Jan 19 12:25:14 2026 +0800
+
+    push
+
+[33mcommit 85a2295dbd21f4f3afac531d7c49b05340f82e4c[m
+Author: Chang Chih Hsuan <24037723@myrp.edu.sg>
+Date:   Mon Jan 19 11:40:44 2026 +0800
+
+    env
+
+[33mcommit 00c5d2073ab7970ce14e20d25c0fadf4d976b3a5[m
+Author: Chang Chih Hsuan <24037723@myrp.edu.sg>
+Date:   Mon Jan 19 11:40:44 2026 +0800
+
+    test
+
+[33mcommit 66ee4c3ec16969b77af398d21f33b254c4f8352b[m
+Author: Chang Chih Hsuan <24037723@myrp.edu.sg>
+Date:   Mon Jan 19 11:37:46 2026 +0800
+
+    Main
+
+[33mcommit e9e72490bcbd8089796b5c8d3ff06e9ae20ed3d4[m
+Author: andytaotest <andytaotest@gmail.com>
+Date:   Tue Jan 13 10:58:42 2026 +0800
+
+    Initial commit
+
+[33mcommit a2fe3cdfd91912d38a05c5b0c74db18f3e0c409f[m
+Author: andytaotest <andytaotest@gmail.com>
+Date:   Mon Jan 12 23:41:01 2026 +0800
+
+    Initialize project using Create React App
